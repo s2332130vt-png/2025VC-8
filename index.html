@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>簡単な計算</title>
+	<script>
+		function calculation(type){
+			var ans;
+			var v1=document.getElementById("a").value;
+			var v2=document.getElementById("b").value;
+			
+			if(type==="add") ans=Number(v1)+Number(v2);
+			if(type==="sub") ans=Number(v1)-Number(v2);
+			if(type==="mul") ans=Number(v1)*Number(v2);
+			if(type==="div") ans=Number(v1)/Number(v2);
+			
+			document.getElementById("kotae").value=ans;
+		}
+	</script>
+</head>
+
+<body>
+	<h1>2つの数の計算</h1>
+	<form>
+		A=<input type="text" id ="a" /><br>
+		B=<input type="text" id ="b" /><br>
+		<input type="button" onclick="calculation('add')" value ="足し算">
+		<input type="button" onclick="calculation('sub')" value ="引き算">
+		<input type="button" onclick="calculation('mul')" value ="掛け算">
+		<input type="button" onclick="calculation('div')" value ="割り算"><br>
+		答え=<input type ="text" id="kotae"/>
+	</form>
+</body>
+</html>
